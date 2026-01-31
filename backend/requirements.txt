@@ -1,0 +1,8 @@
+sqlmodel
+fastapi
+starlette
+uvicorn
+pydantic-settings
+pydantic
+langchain
+langchain-openai
